@@ -3,14 +3,14 @@
 
 const BLOCS = {
   informatique: { titre: "Informatique", questions: QUESTIONS_INFORMATIQUE }
-  // pays: { titre: "Pays", questions: QUESTIONS_PAYS },   <- à ajouter plus tard
+  // pays: { titre: "Pays", questions: QUESTIONS_PAYS },   <-- à ajouter plus tard
 };
 
 const DUREE_CHRONO = 90;      // secondes (comme le badge "Chrono 90s")
 const NB_QUESTIONS = 10;
 const CLE_CLASSEMENT = "quizculture_classement";
 
-// --- Éléments du DOM ---
+//Éléments du DOM
 const zoneQuiz = document.getElementById("quiz");
 const ecranAccueil = document.getElementById("quiz-accueil");
 const ecranJeu = document.getElementById("quiz-jeu");
@@ -27,7 +27,7 @@ const elMessage = document.getElementById("quiz-message");
 const elClassement = document.getElementById("quiz-classement");
 const badgeChrono = document.querySelector(".badge-chrono");
 
-// --- État ---
+// État 
 let questions = [];
 let indexQuestion = 0;
 let score = 0;
@@ -36,7 +36,7 @@ let minuteur = null;
 let blocActuel = "";
 let verrouille = false;
 
-// Mélange Fisher-Yates
+// Mélange 
 function melanger(tableau) {
   const copie = [...tableau];
   for (let i = copie.length - 1; i > 0; i--) {
