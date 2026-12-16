@@ -1,2 +1,2 @@
 # QuizCultureProject
-un Petit site de quiz réaliser avec Chris Ryan Thu et thomas
+un Petit site de quiz réaliser avec Chris Rayan Thu et thomas
